@@ -195,3 +195,4 @@ This extraction focused on **quality over quantity**. Only components that were:
 - ✅ Well-structured and documented
 
 Were included in the final project. All broken, complex, or error-prone components were discarded to create a clean, working foundation for the policy tracker application. # CRM
+# CRM
